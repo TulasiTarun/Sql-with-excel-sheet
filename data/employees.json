@@ -1,0 +1,6 @@
+[
+  {"id": 1, "uid": "employee-1", "hospital_id": 1, "name": "Dr. Alice Morgan", "role": "Cardiologist"},
+  {"id": 2, "uid": "employee-2", "hospital_id": 1, "name": "Nurse Ben Carter", "role": "RN"},
+  {"id": 3, "uid": "employee-3", "hospital_id": 2, "name": "Dr. Carol Lee", "role": "Pediatrician"},
+  {"id": 4, "uid": "employee-4", "hospital_id": 2, "name": "Technician Dan Park", "role": "Lab Tech"}
+]

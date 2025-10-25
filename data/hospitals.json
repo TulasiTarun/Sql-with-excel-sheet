@@ -1,0 +1,4 @@
+[
+  {"id": 1, "uid": "hospital-1", "name": "Central City Hospital", "address": "123 Main St, Central City", "phone": "555-0101"},
+  {"id": 2, "uid": "hospital-2", "name": "Riverside Medical Center", "address": "45 River Rd, Riverside", "phone": "555-0202"}
+]

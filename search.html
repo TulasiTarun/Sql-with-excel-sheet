@@ -1,0 +1,55 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SQL Practice - Mainproject</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="center">
+    <div class="card">
+      <h1>SQL Practice (Client-side)</h1>
+
+      <div style="display:flex;gap:8px;margin-bottom:8px;align-items:center">
+        <select id="tableSelect">
+          <option value="all">All tables</option>
+          <option value="hospitals">Hospitals</option>
+          <option value="employees">Employees</option>
+          <option value="patients">Patients</option>
+          <option value="medical_records">Medical Records</option>
+        </select>
+        <input id="q" placeholder="Quick search or WHERE clause e.g. name LIKE 'Tulasi'" style="flex:1"/>
+      </div>
+
+      <div style="display:flex;gap:8px;margin-bottom:12px;align-items:center">
+        <input type="file" id="fileInput" accept=".xlsx,.xls,.csv" />
+        <button id="importBtn">Import Excel/CSV</button>
+        <span style="color:var(--muted);font-size:13px">Upload .xlsx or .csv. Sheets will be added as tables.</span>
+      </div>
+      <!-- NOTE: Supported formats: .xlsx, .xls, .csv. The first row of each sheet is used as column headers. Uploaded sheets are added as new tables (sheet name -> table key). -->
+
+      <label for="sql">Write a SQL query (SELECT ... FROM ... WHERE ...)</label>
+      <textarea id="sql" rows="6" placeholder="SELECT * FROM patients WHERE age>30"></textarea>
+      <div style="display:flex;gap:8px;margin-top:8px">
+        <button id="runSql">Run SQL</button>
+        <select id="examples">
+          <option value="">Example queries</option>
+          <option value="SELECT * FROM hospitals">Show hospitals</option>
+          <option value="SELECT name,phone FROM hospitals WHERE name LIKE 'Central'">Hospital phone</option>
+          <option value="SELECT name,role FROM employees WHERE role LIKE 'Dr.'">Doctors</option>
+          <option value="SELECT * FROM patients WHERE age>30">Patients older than 30</option>
+          <option value="SELECT diagnosis,date FROM medical_records WHERE diagnosis LIKE 'flu'">Flu records</option>
+        </select>
+        <button id="clearSql">Clear</button>
+        <button id="downloadCsv">Download CSV</button>
+      </div>
+
+      <div id="results" style="margin-top:12px"></div>
+    </div>
+  </main>
+  <!-- SheetJS (xlsx) for client-side Excel/CSV parsing -->
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+  <script src="search.js"></script>
+</body>
+</html>

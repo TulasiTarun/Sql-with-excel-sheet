@@ -1,0 +1,6 @@
+[
+  {"id": 1, "uid": "patient-1", "hospital_id": 1, "name": "Tulasi B", "age": 34},
+  {"id": 2, "uid": "patient-2", "hospital_id": 1, "name": "Tarun K", "age": 28},
+  {"id": 3, "uid": "patient-3", "hospital_id": 2, "name": "Uma S", "age": 45},
+  {"id": 4, "uid": "patient-4", "hospital_id": 2, "name": "Vikram R", "age": 52}
+]

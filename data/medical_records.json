@@ -1,0 +1,6 @@
+[
+  {"id": 1, "uid": "record-1", "patient_id": 1, "diagnosis": "Hypertension", "date": "2024-11-01"},
+  {"id": 2, "uid": "record-2", "patient_id": 2, "diagnosis": "Fractured arm", "date": "2025-02-14"},
+  {"id": 3, "uid": "record-3", "patient_id": 3, "diagnosis": "Seasonal flu", "date": "2025-01-22"},
+  {"id": 4, "uid": "record-4", "patient_id": 4, "diagnosis": "Diabetes", "date": "2023-07-10"}
+]
